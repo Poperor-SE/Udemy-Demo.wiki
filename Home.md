@@ -1,3 +1,7 @@
-# Welcome to the Udemy-Demo wiki!
-## Welcome to the Udemy-Demo wiki!
-### Welcome to the Udemy-Demo wiki!
+# Heading 1
+
+## Heading 2
+
+### Heading 3
+
+Welcome to the Udemy-Demo wiki!
