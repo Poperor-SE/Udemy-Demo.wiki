@@ -21,6 +21,12 @@ Welcome to the Udemy-Demo wiki!
 
 [Contact me via e-mail](mailto:per.brannstrom@gmail.com)
 
+<div align="left"> 
+	<a href="https://www.youtube.com/watch?v=Z-vZuBX0Cmk"> 
+		<img src="https://img.youtube.com/vi/Z-vZuBX0Cmk/0.jpg" style="width:100%;"> 
+	</a> 
+</div>
+
 Tables in the wiki:
 
 | **Information type** | **Description** |
